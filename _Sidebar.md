@@ -8,3 +8,8 @@
 - [Canvases and Examples](Canvases-and-Examples)
 - [Profiles and Packaging](Profiles-and-Packaging)
 - [Troubleshooting](Troubleshooting)
+
+**Community**
+
+- [Discord](https://discord.gg/UJHvzkwtu)
+- [YouTube](https://www.youtube.com/@pmacharzewski)

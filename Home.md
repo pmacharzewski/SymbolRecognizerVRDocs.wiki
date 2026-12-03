@@ -32,3 +32,8 @@ Recording and training happen in the editor only. A packaged game recognizes dra
 - [Canvases and Examples](Canvases-and-Examples): built-in drawing canvases, panels, example maps.
 - [Profiles and Packaging](Profiles-and-Packaging): duplicating, moving, exporting, cooking.
 - [Troubleshooting](Troubleshooting): common problems and where to get help.
+
+## Community
+
+- [Discord](https://discord.gg/UJHvzkwtu): ask questions and talk with other users.
+- [YouTube](https://www.youtube.com/@pmacharzewski): videos and tutorials.

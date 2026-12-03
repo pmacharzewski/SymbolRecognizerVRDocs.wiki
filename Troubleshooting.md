@@ -14,7 +14,8 @@
 
 ## Get help
 
-- [Discord](https://discord.gg/UJHvzkwtu)
+- [Discord](https://discord.gg/UJHvzkwtu): questions and talk with other users
+- [YouTube](https://www.youtube.com/@pmacharzewski): videos and tutorials
 - [SymbolRecognizerVR on Fab](https://www.fab.com/listings/024a1b8e-d762-481c-86fe-736b9b654df6)
 - [pmacharzewski@gmail.com](mailto:pmacharzewski@gmail.com)
 
